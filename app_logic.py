@@ -137,6 +137,7 @@ class Logic(QMainWindow, Ui_RecipesApp):
         self.recipe_view_servings.setText('')
         self.recipe_view_time.setText('')
         self.recipe_view_ingredients.setText('')
+        self.recipe_view_instructions.setText('')
 
         self.recipe_error_message.setText('')
         self.stackedWidget.setCurrentIndex(0)
